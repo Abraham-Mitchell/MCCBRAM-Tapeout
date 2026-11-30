@@ -1,5 +1,6 @@
 * NGSPICE file created from XOR.ext - technology: sky130A
 
+* Width x Height = 3.60u x 3.20u
 .subckt XOR GND VPB B OUT A VDD
 X0 OUT a_35_297# a_285_297# VPB sky130_fd_pr__pfet_01v8_hvt ad=0.3 pd=2.6 as=0.26 ps=2.52 w=1 l=0.15
 X1 OUT B a_285_47# GND sky130_fd_pr__nfet_01v8 ad=0.25025 pd=1.42 as=0.08775 ps=0.92 w=0.65 l=0.15
