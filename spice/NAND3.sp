@@ -1,7 +1,7 @@
 * NAND3 definition
 .SUBCKT NAND3 A B C OUT VDD GND
 
-*Width x Height = 2.215 x 1.970 
+* Width x Height = 2.215 x 1.970 
 * NMOS (series)
 XND1 OUT C N1 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42
 XND2 N1 B N2 GND sky130_fd_pr__nfet_01v8 L=0.15 W=0.42
