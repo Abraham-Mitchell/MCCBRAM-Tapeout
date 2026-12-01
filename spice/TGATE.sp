@@ -1,0 +1,10 @@
+.SUBCKT TGATE A OUT GN GP VPB VNB
+
+* Width x Height = 1.18u x 2.285u
+* NMOS
+XND1 A GN OUT VNB sky130_fd_pr__nfet_01v8 L=0.15 W=0.42
+
+* PMOS
+XPU1 A GP OUT VPB sky130_fd_pr__pfet_01v8 L=0.15 W=0.42
+
+.ENDS TGATE
