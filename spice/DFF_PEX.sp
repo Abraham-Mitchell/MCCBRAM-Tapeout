@@ -1,4 +1,5 @@
 * NGSPICE file created from DFF.ext - technology: sky130A
+*!!!!!!!!!!!!!!!!!!!!!DOES NOT CONTAIN INVERTER FOR clk_bar! WILL NEED TO IMPLEMENT AT TOP LEVEL!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 .subckt DFF VDD IN GND OUT VNB VPB clk_bar CLK
 X0 a_2942_1788# a_2707_1788# GND.t1 VNB.t1 sky130_fd_pr__nfet_01v8 ad=0.1281 pd=1.45 as=0.1407 ps=1.51 w=0.42 l=0.15
