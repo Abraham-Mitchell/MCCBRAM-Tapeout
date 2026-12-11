@@ -1,4 +1,5 @@
 * NGSPICE file created from DFF_LE.ext - technology: sky130A
+*!!!!!!!!!!!!!!!!!!!!!DOES NOT CONTAIN INVERTERS FOR clk_bar, sel_r_bar, or ce_bar! WILL NEED TO IMPLEMENT AT TOP LEVEL!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 .subckt DFF_LE IN RST VDD GND OUT VNB VPB ce_bar CE sel_r_bar SEL_R clk_bar CLK
 X0 a_1538_1788# sel_r_bar.t0 RST.t0 VPB.t3 sky130_fd_pr__pfet_01v8 ad=0.1407 pd=1.51 as=0.1407 ps=1.51 w=0.42 l=0.15
